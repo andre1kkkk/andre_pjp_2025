@@ -7,8 +7,9 @@
 
 <?php
 
-$nomes = [ 
-    'ana','joeling','cassio'];
-foreach ($nomes as $index => $nome) {
-    echo "numero ".$index. ",".$nome;
-} ?>
+//$nomes = [ 
+  //  "first'ana','joeling','cassio'];
+//foreach ($nomes as $index => $nome) {
+  //  echo "numero ".$index. ",".$nome;
+//} ?>
+
